@@ -1,0 +1,25 @@
+.time-of-day button {
+  background-color: transparent;
+  color: #333;
+
+  border: 1px solid #333;
+  border-radius: 12px;
+
+  padding: 10px 24px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.time-of-day button:hover {
+  background-color: #ddd;
+  transform: translateY(-2px);
+}
+
+.time-of-day button:active {
+  transform: scale(0.95);
+}
