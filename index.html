@@ -12,53 +12,61 @@
     </header>
     <main>
       <section>
-        <div class="time-of-day">
-          <button type="button" data-time-of-day="morning">Manhã</button>
-          <button type="button" data-time-of-day="afternoon">Tarde</button>
-          <button type="button" data-time-of-day="evening">Noite</button>
-        </div>
-        <div class="timer">
-          <p>25:00</p>
-          <p>Foco</p>
-        </div>
-        <div class="controls">
-          <button type="button" data-time="25">25 min</button>
-          <button type="button" data-time="5">5 min</button>
-          <button type="button" data-time="15">15 min</button>
-        </div>
-        <div class="actions">
-          <button type="button" data-action="start-timer">Iniciar</button>
-          <button type="button" data-action="reset-timer">Reiniciar</button>
-        </div>
-        <div class="progress-bar">
-          <div class="progress-info">
+        <div class="pomodoro-container">
+          <div class="time-of-day">
+            <button type="button" data-time-of-day="morning">Manhã</button>
+            <button type="button" data-time-of-day="afternoon">Tarde</button>
+            <button type="button" data-time-of-day="evening">Noite</button>
+          </div>
+          <div class="timer">
+            <p class="time">25:00</p>
+            <p class="focus">Foco</p>
+          </div>
+          <div class="controls">
+            <button type="button" data-time="25">25 min</button>
+            <button type="button" data-time="5">5 min</button>
+            <button type="button" data-time="15">15 min</button>
+          </div>
+          <div class="actions">
+            <button type="button" data-action="start-timer">Iniciar</button>
+            <button type="button" data-action="reset-timer">Reiniciar</button>
+          </div>
+          <div class="progress-bar">
             <p>Tarefas Concluídas</p>
-            <p>0%</p>
-            <p>0 de 3 tarefas</p>
+            <div class="meter-bar">
+              <span class="progress"></span>
+            </div>
+            <div class="progress-info">
+              <p>0%</p>
+              <p>0 de 3 tarefas</p>
+            </div>
           </div>
-        </div>
-        <div class="task-list">
-          <div>
-            <form>
-              <input type="text" placeholder="Adicione uma nova tarefa..." />
-              <button type="button" data-action="submit-task">Adicionar</button>
-            </form>
-          </div>
-          <div>
-            <ul>
-              <li>
-                <input type="checkbox" />
-                <span>Tarefa 1</span>
-              </li>
-              <li>
-                <input type="checkbox" />
-                <span>Tarefa 2</span>
-              </li>
-              <li>
-                <input type="checkbox" />
-                <span>Tarefa 3</span>
-              </li>
-            </ul>
+          <div class="task-list">
+            <p>Lista de Tarefas</p>
+            <div>
+              <form>
+                <input type="text" placeholder="Adicione uma nova tarefa..." />
+                <button type="button" data-action="submit-task">
+                  Adicionar
+                </button>
+              </form>
+            </div>
+            <div>
+              <ul>
+                <li>
+                  <input type="checkbox" />
+                  <span>Tarefa 1</span>
+                </li>
+                <li>
+                  <input type="checkbox" />
+                  <span>Tarefa 2</span>
+                </li>
+                <li>
+                  <input type="checkbox" />
+                  <span>Tarefa 3</span>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>

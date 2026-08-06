@@ -1,3 +1,55 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    0deg,
+    rgba(245, 135, 32, 1) 0%,
+    rgba(255, 210, 148, 1) 91%
+  );
+}
+header {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+}
+
+.pomodoro-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.timer {
+  height: 250px;
+  width: 250px;
+  background: #ffe27a;
+  background: radial-gradient(
+    circle,
+    rgba(255, 226, 122, 1) 0%,
+    rgba(237, 121, 92, 1) 100%
+  );
+  border-radius: 50%;
+  /* display: inline-block; */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+
+  .time {
+    font-size: 70px;
+    margin-bottom: -50px;
+  }
+
+  .focus {
+    font-size: 30px;
+  }
+}
+
 .time-of-day button {
   background-color: transparent;
   color: #333;
@@ -22,4 +74,97 @@
 
 .time-of-day button:active {
   transform: scale(0.95);
+}
+
+.controls button {
+  background-color: transparent;
+  color: #333;
+
+  border: 1px solid #333;
+  border-radius: 12px;
+
+  padding: 10px 24px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.controls button:hover {
+  background-color: #ddd;
+  transform: translateY(-2px);
+}
+
+.controls button:active {
+  transform: scale(0.95);
+}
+
+.actions button {
+  background-color: transparent;
+  color: #333;
+
+  border: 1px solid #333;
+  border-radius: 12px;
+
+  padding: 10px 24px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.actions button:hover {
+  background-color: #ddd;
+  transform: translateY(-2px);
+}
+
+.actions button:active {
+  transform: scale(0.95);
+}
+
+.meter-bar {
+  width: 100%;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress {
+  display: block;
+  width: 65%;
+  height: 100%;
+  border-radius: inherit;
+
+  background: linear-gradient(90deg, #f58720, #ffb65c, #ffd294);
+
+  box-shadow: 0 0 10px rgba(245, 135, 32, 0.5);
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 14px;
+  gap: 40rem;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  background: linear-gradient(
+    0deg,
+    rgba(255, 190, 138, 1) 0%,
+    rgba(255, 219, 140, 1) 100%
+  );
+  border-radius: 12px;
 }
