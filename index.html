@@ -19,7 +19,7 @@
             <button type="button" data-time-of-day="evening">Noite</button>
           </div>
           <div class="timer">
-            <p class="time">25:00</p>
+            <p class="countdown" id="countdown">25 : 00</p>
             <p class="focus">Foco</p>
           </div>
           <div class="controls">
@@ -28,8 +28,9 @@
             <button type="button" data-time="15">15 min</button>
           </div>
           <div class="actions">
-            <button type="button" data-action="start-timer">Iniciar</button>
-            <button type="button" data-action="reset-timer">Reiniciar</button>
+            <button type="button" id="start-timer">Iniciar</button>
+            <button type="button" id="stop-timer">Pausar</button>
+            <button type="button" id="reset-timer">Reiniciar</button>
           </div>
           <div class="progress-bar">
             <p>Tarefas Concluídas</p>
@@ -72,5 +73,6 @@
       </section>
     </main>
     <footer></footer>
+    <script src="main.js"></script>
   </body>
 </html>
