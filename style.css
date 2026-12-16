@@ -40,7 +40,7 @@ main {
   align-items: center;
   gap: 2rem;
 
-  .time {
+  .countdown {
     font-size: 70px;
     margin-bottom: -50px;
   }
